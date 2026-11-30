@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@pixiv/three-vrm": "^3.5.5",
+    "@pixiv/three-vrm": "^3.6.0",
     "lil-gui": "^0.21.0",
     "three": "^0.186.1"
   },
